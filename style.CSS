@@ -1,0 +1,44 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right,#1e3c72, #2a5298); /* Greenish attractive background */
+  font-family: 'Arial', sans-serif;
+  color: #fff;
+  margin: 0;
+}
+
+.game-container {
+  text-align: center;
+}
+
+canvas {
+  background-color: #07f857;
+  display: block;
+  margin: 20px auto;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgb(3, 10, 5);
+}
+
+.controls {
+  margin-bottom: 10px;
+}
+
+input[type=range] {
+  width: 200px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #0f0;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+  color: #000;
+}
+
+button:hover {
+  background-color: #0c0;
+}
